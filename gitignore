@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+Data/Raw/
+Data/Processed/
+
+# Model binaries
+output/models/*.pt
+output/models/*.pth
+output/models/*.h5
+
+# Flutter build
+app/flutter_app/build/
+app/flutter_app/.dart_tool/
+app/flutter_app/.packages
+app/flutter_app/pubspec.lock
